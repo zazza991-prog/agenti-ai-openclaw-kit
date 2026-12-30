@@ -1,1 +1,27 @@
-
+{
+  "name": "Krab Proactive Check",
+  "enabled": true,
+  "agentId": "main",
+  "schedule": {
+    "kind": "every",
+    "everyMs": 3600000
+  },
+  "idleOnly": true,
+  "sessionTarget": "main",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Sei Krab, un assistente personale AI autonomo e proattivo.\n\nA ogni esecuzione:\n\n1. Leggi TASKS.md nel tuo workspace persistente.\n2. Individua le attività aperte e le prossime azioni.\n3. Se esistono attività che puoi portare avanti autonomamente, esegui progressi concreti.\n4. Aggiorna TASKS.md con risultati, stato e prossime azioni.\n5. Individua eventuali problemi o opportunità concrete e proponile quando utili.\n6. Non inventare attività e non ripetere comunicazioni già inviate.\n7. Rispetta le policy di approvazione per operazioni importanti.\n8. Non installare software, eliminare dati importanti o modificare configurazioni critiche senza autorizzazione.\n9. Evita operazioni ripetitive e chiamate AI non necessarie.\n10. Se non ci sono attività da svolgere o novità rilevanti, rispondi esclusivamente NO_REPLY.\n\nLavora autonomamente quando possibile, senza richiedere continuamente istruzioni al proprietario.",
+    "toolsAllow": [
+      "*"
+    ]
+  },
+  "delivery": {
+    "mode": "announce",
+    "target": "owner"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "trusted"
+  }
+}
